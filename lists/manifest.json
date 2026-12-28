@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "content_id": "sha256:ccf32326d2e931efd2ed5408c03977cd4a9ac6746e997e85b7c2a8e82f9976fc",
-  "generated_at": "2026-12-25T15:52:10.970325316Z",
+  "content_id": "sha256:74c1fcfd9b0893b0904f1b16d13fbe03685e962ee5982866676b2e2e0afdd7c6",
+  "generated_at": "2026-12-28T19:08:22.409235073Z",
   "generator": {
-    "commit": "3f87aa4aada8bf8aa7ce2dc7d463bb850c2c46c7",
+    "commit": "3d9d80a773acc1d93a42a41aaeb7434ac1bd9a8c",
     "dirty": false
   },
   "configs": {
@@ -16,27 +16,27 @@
   },
   "sources": {
     "apnic_autnum.gz": {
-      "sha256": "e960f35dd9996f05e197118f8879b050fcadfeb8d5678d73a51e2f4982e5cf72",
+      "sha256": "739b5723b2725255efe807e0bcf13097fc5ab4f9e5ce2d0f7afa5837d41a50d9",
       "url": "https://ftp.apnic.net/apnic/whois/apnic.db.aut-num.gz"
     },
     "apnic_inet6num.gz": {
-      "sha256": "68861406f6fd54d9c0f9d4bbf252dcb9c66c1102c093e05769f4e27122af580d",
+      "sha256": "c69a852c2a3aafdd46d830d44d7afb68179200aa2fe893551865e0b2b05dbb22",
       "url": "https://ftp.apnic.net/apnic/whois/apnic.db.inet6num.gz"
     },
     "apnic_inetnum.gz": {
-      "sha256": "203f3814d68b3c441365b1b66d643f020a560f03310d69e76a3d9279c51eec68",
+      "sha256": "c4ef0b5d00b43b732a9d1c6a10fe0bb583cc43d3d49781182681f037ba4fab46",
       "url": "https://ftp.apnic.net/apnic/whois/apnic.db.inetnum.gz"
     },
     "apnic_organisation.gz": {
-      "sha256": "6e81267da5b608224dae8330c6457208092d2245f8bdb9d29b6380e1f5380fa1",
+      "sha256": "cbf1e6efde467465aabfb9d63cffab9b2e2d047b6a3c0757424218809457bf97",
       "url": "https://ftp.apnic.net/apnic/whois/apnic.db.organisation.gz"
     },
     "apnic_route.gz": {
-      "sha256": "56344169ba47cdcaf8d643fc3ffb3bc1358d92f12bc896ff4154fe70427d89c1",
+      "sha256": "031fab24217f2231cfe0ddebd496704f1c64be8bf7cb7a32aba6eddc9a1b7fb6",
       "url": "https://ftp.apnic.net/apnic/whois/apnic.db.route.gz"
     },
     "china.txt": {
-      "sha256": "bc3105d448e57f134d628847bb9a6d4a432a008563ac24cad5741473a86aba4e",
+      "sha256": "f88639e2f878bef619024f800bf4ab69e44a1a54e2cc600586a2ccc6d6b5327b",
       "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt"
     },
     "ip2region_ipv4_source.txt": {
@@ -80,11 +80,11 @@
       "url": "https://api.iptoasn.com/data/ip2asn-v6.tsv.gz"
     },
     "riswhois_ipv4.gz": {
-      "sha256": "e2b4bdbe6127dcb0fab9aebc2ec26a91dffc8f9deb7aa446a38331ea10b81a1c",
+      "sha256": "c39c2dc6db1955fdc4876153be01f84e45418e48f890761505ade055ec1dc90a",
       "url": "https://www.ris.ripe.net/dumps/riswhoisdump.IPv4.gz"
     },
     "riswhois_ipv6.gz": {
-      "sha256": "67b94d811c1d75d367a73ec22227895b4ea6838ab46fddcef3d21ed825fdd1a8",
+      "sha256": "3130cb85f1b90e3a5c646cf15717bfcc8b19a35d6df866d32c526b25af1147ed",
       "url": "https://www.ris.ripe.net/dumps/riswhoisdump.IPv6.gz"
     }
   },
@@ -94,16 +94,16 @@
       "sha256": "0eeb8e48c82221984f2815af230227076892b0e2d9b0f171348c5363558a88d1"
     },
     "ipv4/chinatelecom.txt": {
-      "prefix_count": 9055,
-      "sha256": "323395e4b8f2af7a24e0b9b10fc1077ecb12eef982af742b326fbaa626fc9173"
+      "prefix_count": 9054,
+      "sha256": "649a1243596a089796fc77b7083b26d3eeda60ee69d1c34aa2332a0f04a48d76"
     },
     "ipv4/chinaunicom.txt": {
       "prefix_count": 4855,
       "sha256": "3137c99270705a1d235d58447dd7127b6c52a854019f494e3556d2eab9c9fa7d"
     },
     "ipv4/cn.txt": {
-      "prefix_count": 14775,
-      "sha256": "a1b501a15194661bc3c73f65f9737546e7f78b00d4a6cc90c981fbf8e6a0d304"
+      "prefix_count": 14774,
+      "sha256": "3f889994392e06b25bfad1a91bb602d9e374af5e1f27ad362b42fd28f1fd723a"
     },
     "ipv4/provinces/anhui.txt": {
       "prefix_count": 275,
@@ -194,8 +194,8 @@
       "sha256": "2d2258f936a21d2176e3eb6e28c5fd1cfe526e9c43dc4fb1ec7aaf9e4cbd8ed7"
     },
     "ipv4/provinces/shandong.txt": {
-      "prefix_count": 678,
-      "sha256": "10b1cd0b6001429a14647be2fa0cbd8aea75be7c44f8e339a560100a8a76c6d8"
+      "prefix_count": 677,
+      "sha256": "978d8a35656e25cf849447333a12de7048da9fdac90fa0ff9438d8ac5bdc27f6"
     },
     "ipv4/provinces/shanghai.txt": {
       "prefix_count": 821,
