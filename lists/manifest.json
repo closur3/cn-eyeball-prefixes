@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
-  "content_id": "sha256:122d4230d56fb1741f28710837bc55c12590c9a25be0aff944bc18bd58fdb39d",
-  "generated_at": "2026-12-30T16:07:06.742667758Z",
+  "content_id": "sha256:15c4ff3ae8be77429b80dc254d4b539ecaf512e98815a2b487efac11185c3134",
+  "generated_at": "2026-12-31T16:29:21.873946556Z",
   "generator": {
-    "commit": "bdc5b0da77f3a5b39accaca7556cd73a90a1252c",
+    "commit": "51d0a1fdd6ec18bce31a9bf5903b5071b6aa6468",
     "dirty": false
   },
   "configs": {
@@ -16,27 +16,27 @@
   },
   "sources": {
     "apnic_autnum.gz": {
-      "sha256": "1bc2829b48ea6a2159276572b06a12d273c9a2ca796f376188343ef0f974a636",
+      "sha256": "450302f8a9b76a4f692b195a9199e21aeed6c2e3cfb374c5f04ca31f1bf76230",
       "url": "https://ftp.apnic.net/apnic/whois/apnic.db.aut-num.gz"
     },
     "apnic_inet6num.gz": {
-      "sha256": "aa92df2fa2e9191d88d78f7878d6719b2f78ed172ed9348e908a71953aa8e9b6",
+      "sha256": "44198efb42abfdf2d11a65d4f5cba21f6553896e88ec04d24bd90fb58acca680",
       "url": "https://ftp.apnic.net/apnic/whois/apnic.db.inet6num.gz"
     },
     "apnic_inetnum.gz": {
-      "sha256": "e232f233a1a410a346e58609e9fab18bdea15e5e836dc6d72b291412d4a0758d",
+      "sha256": "65b53ed536123ec17b1b559e732c03dca27f2da2d1dbac2cca8f538c58f78546",
       "url": "https://ftp.apnic.net/apnic/whois/apnic.db.inetnum.gz"
     },
     "apnic_organisation.gz": {
-      "sha256": "ab8791b52cd3afee58a1f5df227ed667c82cdbb05c827d7d7d076c4330880729",
+      "sha256": "64589722c7dbdfc7333d5b06bc007df776f16ec44ae53e59f41aa0f893814434",
       "url": "https://ftp.apnic.net/apnic/whois/apnic.db.organisation.gz"
     },
     "apnic_route.gz": {
-      "sha256": "48df4d763377ae213d85efd638c1ce1fe1195e514b82582deb24dd421c7f9c31",
+      "sha256": "4642bdf7e9ab287bb18a9b19034523bff4a7875c6b6d9b5f48b204881f2f2013",
       "url": "https://ftp.apnic.net/apnic/whois/apnic.db.route.gz"
     },
     "china.txt": {
-      "sha256": "e2ae203f6a18cb75234ce751fd05b125f2967be6703a597b961a7da2ccd4feab",
+      "sha256": "8024c93391c3716a68512569282dc034d7694bbc691582f04d8e737f871c412e",
       "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china.txt"
     },
     "ip2region_ipv4_source.txt": {
@@ -44,11 +44,11 @@
       "url": "https://raw.githubusercontent.com/lionsoul2014/ip2region/master/data/ipv4_source.txt"
     },
     "ipdata_aliyun.txt": {
-      "sha256": "09d8965282bd0eb731f9c9bf7d26371d3e1e930006dbc4df7aa0351fde68dcff",
+      "sha256": "158482bae63903937867dd90f537ee4338f6cf06bf9d29d4257155c47e601be8",
       "url": "https://raw.githubusercontent.com/axpwx/IP-Data/master/provider/aliyun-cidr-ipv4.txt"
     },
     "ipdata_baidu.txt": {
-      "sha256": "9b04a2d0d1bd22c9e294bbc86227bee77e03860329a8c23de23d6ceea2303b41",
+      "sha256": "8210e57e8506cba10a753cc053db8f0c6e76284166f4a71df4ac39aa0f49d0e6",
       "url": "https://raw.githubusercontent.com/axpwx/IP-Data/master/provider/baidu-cidr-ipv4.txt"
     },
     "ipdata_huawei.txt": {
@@ -56,15 +56,15 @@
       "url": "https://raw.githubusercontent.com/axpwx/IP-Data/master/provider/huawei-cidr-ipv4.txt"
     },
     "ipdata_jdcloud.txt": {
-      "sha256": "213ab1d20b71deae00cbb2efba786291ff3aa96e9c99f4e5f976a3cb6b11ddb0",
+      "sha256": "36ca536012d7a5ce835b1ac263d38f8b97e51ae70f4ec296f699c324b8c4bf14",
       "url": "https://raw.githubusercontent.com/axpwx/IP-Data/master/provider/jdcloud-cidr-ipv4.txt"
     },
     "ipdata_ksyun.txt": {
-      "sha256": "53ba1b9d95db1a00ec420840ba08dcfd7d7333cd5de5172cfbfdd88269a042b0",
+      "sha256": "fb47d6872b65b144f72e8e548a0ff5eb9694b36730b2dc19dee3a66a32532fcb",
       "url": "https://raw.githubusercontent.com/axpwx/IP-Data/master/provider/ksyun-cidr-ipv4.txt"
     },
     "ipdata_tencent.txt": {
-      "sha256": "3d50c38cf942a225af7c31061b7213bf1c2d516629d44d3b0fd89b93d87b690f",
+      "sha256": "5d7337b616d4ffed2fed1897b1f0cc6013eeab508e9118d69f8473a0f32c1203",
       "url": "https://raw.githubusercontent.com/axpwx/IP-Data/master/provider/tencent-cidr-ipv4.txt"
     },
     "ipdata_ucloud.txt": {
@@ -80,11 +80,11 @@
       "url": "https://api.iptoasn.com/data/ip2asn-v6.tsv.gz"
     },
     "riswhois_ipv4.gz": {
-      "sha256": "8b920622178104d77b1ebc807dca013c2c8567a7f463c022f0994839d86e4b24",
+      "sha256": "1fe246a9dc84e14435b7b004ee7809eb2a314a1c82ea5bd51c743a2d7bfd5f2d",
       "url": "https://www.ris.ripe.net/dumps/riswhoisdump.IPv4.gz"
     },
     "riswhois_ipv6.gz": {
-      "sha256": "6f29612a8bb7da458ebdcf5b25ae9c873e67c644a38a0ccec42317ec28c19f79",
+      "sha256": "f02418fd1793ef55f1dc1c73504e928214c20bab7312859ce208dfab252dc2c8",
       "url": "https://www.ris.ripe.net/dumps/riswhoisdump.IPv6.gz"
     }
   },
@@ -94,16 +94,16 @@
       "sha256": "0eeb8e48c82221984f2815af230227076892b0e2d9b0f171348c5363558a88d1"
     },
     "ipv4/chinatelecom.txt": {
-      "prefix_count": 9057,
-      "sha256": "ca210e70c4807caac28c87a11c3c9ef68b9537d66776bbc9f9177941509f00db"
+      "prefix_count": 9060,
+      "sha256": "bc98d3cafb7a3b8f9f9e2e561d0d153a10eac1c7c51283a607898767a0ce6a57"
     },
     "ipv4/chinaunicom.txt": {
       "prefix_count": 4855,
       "sha256": "3137c99270705a1d235d58447dd7127b6c52a854019f494e3556d2eab9c9fa7d"
     },
     "ipv4/cn.txt": {
-      "prefix_count": 14777,
-      "sha256": "4a6bb5d9be11c20d8c4f3d15395a4f76c8e99101fb3b8c27f525edded53f82ac"
+      "prefix_count": 14780,
+      "sha256": "d64bb76f3949d0e02a8d83b2d67a89066b2f3799d3baa054b5b1da2892bc936a"
     },
     "ipv4/provinces/anhui.txt": {
       "prefix_count": 275,
@@ -198,8 +198,8 @@
       "sha256": "978d8a35656e25cf849447333a12de7048da9fdac90fa0ff9438d8ac5bdc27f6"
     },
     "ipv4/provinces/shanghai.txt": {
-      "prefix_count": 821,
-      "sha256": "d3e3744a88597d8a4052646f40ff5c1725d422da0c5d5e4cd8528ca2c9d6d77b"
+      "prefix_count": 824,
+      "sha256": "3ea783285a6e0053087e1442264a3b99c079f43212cb670b16e74ba8137102f3"
     },
     "ipv4/provinces/shanxi.txt": {
       "prefix_count": 267,
